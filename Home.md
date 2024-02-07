@@ -8,7 +8,7 @@ Here is my text.
 | I'm trying this table thing | Good job |
 
 ## This is Dahyun from TWICE
-![Dahyun, My Daughter]()
+![Dahyun, My Daughter](https://raw.githubusercontent.com/rgtesa/Writing-Samples/main/TWICE_Dahyun_Taste_of_Love_Taste_Ver._promo_photo.webp)
 
 
 ### Heading 3
