@@ -8,6 +8,7 @@ Here is my text.
 | I'm trying this table thing | Good job |
 
 ## This is Dahyun from TWICE
+![Dahyun, My Daughter]()
 
 
 ### Heading 3
